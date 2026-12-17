@@ -1,0 +1,582 @@
+[
+  {
+    "name": "CUBA LIBRE",
+    "ingredients": [
+      [
+        70,
+        "HAVANA CLUB"
+      ],
+      [
+        170,
+        "COLA"
+      ]
+    ]
+  },
+  {
+    "name": "ROSATO TONIC",
+    "ingredients": [
+      [
+        40,
+        "ROSATO"
+      ],
+      [
+        120,
+        "TONIC WATER"
+      ]
+    ]
+  },
+  {
+    "name": "ROSATO SPRITZ",
+    "ingredients": [
+      [
+        50,
+        "ROSATO"
+      ],
+      [
+        100,
+        "PROSECCO"
+      ]
+    ]
+  },
+  {
+    "name": "APEROL SPRITZ",
+    "ingredients": [
+      [
+        60,
+        "APEROL"
+      ],
+      [
+        90,
+        "PROSECCO"
+      ],
+      [
+        30,
+        "SPRUDEL"
+      ]
+    ]
+  },
+  {
+    "name": "APEROL SOUR",
+    "ingredients": [
+      [
+        50,
+        "APEROL"
+      ],
+      [
+        30,
+        "ZITRONENSAFT"
+      ],
+      [
+        20,
+        "ORANGENSAFT"
+      ],
+      [
+        10,
+        "SIMPLE"
+      ]
+    ]
+  },
+  {
+    "name": "ITALIAN SOUR",
+    "ingredients": [
+      [
+        60,
+        "APEROL"
+      ],
+      [
+        30,
+        "AMARETTO"
+      ],
+      [
+        30,
+        "ZITRONENSAFT"
+      ],
+      [
+        5,
+        "SIMPLE"
+      ]
+    ]
+  },
+  {
+    "name": "SCREWDRIVER",
+    "ingredients": [
+      [
+        50,
+        "VODKA"
+      ],
+      [
+        100,
+        "ORANGENSAFT"
+      ]
+    ]
+  },
+  {
+    "name": "VODKA TONIC",
+    "ingredients": [
+      [
+        50,
+        "VODKA"
+      ],
+      [
+        90,
+        "TONIC WATER"
+      ],
+      [
+        10,
+        "ZITRONENSAFT"
+      ],
+      [
+        5,
+        "SIMPLE"
+      ]
+    ]
+  },
+  {
+    "name": "AMARETTO SOUR",
+    "ingredients": [
+      [
+        50,
+        "AMARETTO"
+      ],
+      [
+        30,
+        "ZITRONENSAFT"
+      ],
+      [
+        20,
+        "ORANGENSAFT"
+      ]
+    ]
+  },
+  {
+    "name": "BELLA DONNA WHITE",
+    "ingredients": [
+      [
+        30,
+        "AMARETTO"
+      ],
+      [
+        30,
+        "HAVANA CLUB"
+      ],
+      [
+        10,
+        "ZITRONENSAFT"
+      ],
+      [
+        5,
+        "SIMPLE"
+      ]
+    ]
+  },
+  {
+    "name": "AMARETTO ORANGE",
+    "ingredients": [
+      [
+        40,
+        "AMARETTO"
+      ],
+      [
+        40,
+        "ORANGENSAFT"
+      ],
+      [
+        20,
+        "ZITRONENSAFT"
+      ]
+    ]
+  },
+  {
+    "name": "GODMOTHER",
+    "ingredients": [
+      [
+        50,
+        "VODKA"
+      ],
+      [
+        20,
+        "AMARETTO"
+      ]
+    ]
+  },
+  {
+    "name": "MIMOSA",
+    "ingredients": [
+      [
+        50,
+        "ORANGENSAFT"
+      ],
+      [
+        50,
+        "PROSECCO"
+      ]
+    ]
+  },
+  {
+    "name": "VODKA SOUR",
+    "ingredients": [
+      [
+        50,
+        "VODKA"
+      ],
+      [
+        25,
+        "ZITRONENSAFT"
+      ],
+      [
+        10,
+        "SIMPLE"
+      ]
+    ]
+  },
+  {
+    "name": "DRACULAS' SNACK",
+    "ingredients": [
+      [
+        40,
+        "BOURBON"
+      ],
+      [
+        20,
+        "ZITRONENSAFT"
+      ],
+      [
+        10,
+        "GRENADINE"
+      ],
+      [
+        10,
+        "SIMPLE"
+      ]
+    ]
+  },
+  {
+    "name": "GRAVEYARD SMASH",
+    "ingredients": [
+      [
+        60,
+        "BOURBON"
+      ],
+      [
+        60,
+        "CRANBERRYSAFT"
+      ],
+      [
+        30,
+        "ZITRONENSAFT"
+      ],
+      [
+        20,
+        "SIMPLE"
+      ]
+    ]
+  },
+  {
+    "name": "GHOSTLY MIST",
+    "ingredients": [
+      [
+        50,
+        "BOURBON"
+      ],
+      [
+        25,
+        "LIMETTENSAFT"
+      ],
+      [
+        120,
+        "CLUB SODA"
+      ],
+      [
+        10,
+        "SIMPLE"
+      ]
+    ]
+  },
+  {
+    "name": "WHITE WITCH",
+    "ingredients": [
+      [
+        60,
+        "HAVANA CLUB"
+      ],
+      [
+        30,
+        "LIMETTENSAFT"
+      ],
+      [
+        20,
+        "SIMPLE"
+      ]
+    ]
+  },
+  {
+    "name": "ZOMBIE OOZE",
+    "ingredients": [
+      [
+        50,
+        "BACARDI RAZZ"
+      ],
+      [
+        120,
+        "CRANBERRYSAFT"
+      ]
+    ]
+  },
+  {
+    "name": "MIDNIGHT SHADOW",
+    "ingredients": [
+      [
+        70,
+        "HAVANA CLUB"
+      ],
+      [
+        200,
+        "COLA"
+      ]
+    ]
+  },
+  {
+    "name": "UNDEAD POTION",
+    "ingredients": [
+      [
+        40,
+        "BACARDI RAZZ"
+      ],
+      [
+        20,
+        "LIMETTENSAFT"
+      ],
+      [
+        100,
+        "FANTA CASSIS"
+      ]
+    ]
+  },
+  {
+    "name": "VAMPIRE BITE",
+    "ingredients": [
+      [
+        45,
+        "BACARDI RAZZ"
+      ],
+      [
+        15,
+        "KIRSCHLIK\u00d6R"
+      ],
+      [
+        15,
+        "ANANASSAFT"
+      ]
+    ]
+  },
+  {
+    "name": "DRAGON BLOOD",
+    "ingredients": [
+      [
+        60,
+        "BACARDI RAZZ"
+      ],
+      [
+        30,
+        "CRANBERRYSAFT"
+      ],
+      [
+        20,
+        "LIMETTENSAFT"
+      ],
+      [
+        10,
+        "KIRSCHLIK\u00d6R"
+      ]
+    ]
+  },
+  {
+    "name": "SPOOKY PUMPKIN",
+    "ingredients": [
+      [
+        40,
+        "BACARDI RAZZ"
+      ],
+      [
+        120,
+        "CRANBERRYSAFT"
+      ],
+      [
+        30,
+        "ORANGENSAFT"
+      ]
+    ]
+  },
+  {
+    "name": "PIXIE CURSE",
+    "ingredients": [
+      [
+        45,
+        "BACARDI RAZZ"
+      ],
+      [
+        45,
+        "ANANASSAFT"
+      ],
+      [
+        5,
+        "KIRSCHLIK\u00d6R"
+      ],
+      [
+        5,
+        "GRENADINE"
+      ]
+    ]
+  },
+  {
+    "name": "POISONOUS SNAKE",
+    "ingredients": [
+      [
+        45,
+        "HAVANA CLUB"
+      ],
+      [
+        20,
+        "LIMETTENSAFT"
+      ],
+      [
+        10,
+        "SIMPLE"
+      ],
+      [
+        120,
+        "CLUB SODA"
+      ]
+    ]
+  },
+  {
+    "name": "FRANKENSTEINS' BREW",
+    "ingredients": [
+      [
+        50,
+        "BOURBON"
+      ],
+      [
+        25,
+        "ZITRONENSAFT"
+      ],
+      [
+        15,
+        "SIMPLE"
+      ],
+      [
+        10,
+        "KIRSCHLIK\u00d6R"
+      ]
+    ]
+  },
+  {
+    "name": "BLACK WIDOW",
+    "ingredients": [
+      [
+        25,
+        "BACARDI RAZZ"
+      ],
+      [
+        25,
+        "ZITRONENSAFT"
+      ],
+      [
+        15,
+        "KIRSCHLIK\u00d6R"
+      ],
+      [
+        10,
+        "SIMPLE"
+      ],
+      [
+        120,
+        "PROSECCO"
+      ]
+    ]
+  },
+  {
+    "name": "PHANTOM PUNCH",
+    "ingredients": [
+      [
+        25,
+        "BACARDI RAZZ"
+      ],
+      [
+        25,
+        "ZITRONENSAFT"
+      ],
+      [
+        80,
+        "FANTA CASSIS"
+      ],
+      [
+        70,
+        "PROSECCO"
+      ]
+    ]
+  },
+  {
+    "name": "GRAVE DIGGER",
+    "ingredients": [
+      [
+        30,
+        "BOURBON"
+      ],
+      [
+        30,
+        "HAVANA CLUB"
+      ],
+      [
+        40,
+        "ORANGENSAFT"
+      ],
+      [
+        10,
+        "ZITRONENSAFT"
+      ],
+      [
+        10,
+        "SIMPLE"
+      ]
+    ]
+  },
+  {
+    "name": "WEREWOLF SOUR",
+    "ingredients": [
+      [
+        60,
+        "BOURBON"
+      ],
+      [
+        30,
+        "ZITRONENSAFT"
+      ],
+      [
+        20,
+        "SIMPLE"
+      ]
+    ]
+  },
+  {
+    "name": "GHOSTBUSTER",
+    "ingredients": [
+      [
+        50,
+        "HAVANA CLUB"
+      ],
+      [
+        30,
+        "KIRSCHLIK\u00d6R"
+      ],
+      [
+        10,
+        "LIMETTENSAFT"
+      ],
+      [
+        100,
+        "FANTA CASSIS"
+      ]
+    ]
+  }
+]
